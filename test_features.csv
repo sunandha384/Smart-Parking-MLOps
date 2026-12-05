@@ -1,0 +1,85 @@
+current_occupancy,capacity,expected_arrivals,departures,visitor_count,campus_activity,hour,risk,condition,occupancy_rate,projected_occupancy
+130,200,9,1,16,2,10,Normal,Regular,0.65,138
+185,200,23,4,7,3,9,At Risk,Regular,0.925,204
+82,200,16,13,16,2,11,Normal,Regular,0.41,85
+152,200,5,14,13,3,15,Normal,Regular,0.76,143
+123,200,6,17,6,3,15,Normal,Regular,0.615,112
+174,200,37,0,12,2,12,At Risk,Regular,0.87,211
+80,200,38,11,7,1,9,Normal,Regular,0.4,107
+144,200,30,7,5,5,9,Normal,Regular,0.72,167
+107,200,16,14,0,1,11,Normal,Regular,0.535,109
+185,200,22,4,0,3,17,At Risk,Regular,0.925,203
+127,200,5,1,7,5,15,Normal,Regular,0.635,131
+166,200,11,11,10,5,17,Normal,Regular,0.83,166
+172,200,7,18,14,5,16,Normal,Regular,0.86,161
+83,200,5,14,16,3,14,Normal,Regular,0.415,74
+98,200,20,3,5,3,11,Normal,Regular,0.49,115
+165,200,9,0,12,4,12,Normal,Regular,0.825,174
+152,200,30,16,4,5,9,Normal,Regular,0.76,166
+98,200,31,2,3,2,17,Normal,Regular,0.49,127
+111,200,15,14,16,4,16,Normal,Regular,0.555,112
+130,200,26,5,14,5,10,Normal,Regular,0.65,151
+106,200,28,17,14,2,13,Normal,Regular,0.53,117
+139,200,19,14,13,2,13,Normal,Regular,0.695,144
+146,200,30,5,5,2,14,Normal,Regular,0.73,171
+172,200,5,6,7,5,8,Normal,Regular,0.86,171
+148,200,13,3,8,1,11,Normal,Regular,0.74,158
+91,200,23,4,15,4,15,Normal,Regular,0.455,110
+97,200,38,1,18,1,11,Normal,Regular,0.485,134
+88,200,37,0,2,3,10,Normal,Regular,0.44,125
+180,200,16,5,11,5,12,Normal,Regular,0.9,191
+182,200,14,12,16,5,15,Normal,Regular,0.91,184
+165,200,37,1,18,2,13,At Risk,Regular,0.825,201
+83,200,25,9,6,5,13,Normal,Regular,0.415,99
+109,200,24,8,2,5,17,Normal,Regular,0.545,125
+141,200,29,1,6,3,13,Normal,Regular,0.705,169
+130,200,11,19,5,5,14,Normal,Regular,0.65,122
+93,200,21,3,11,2,13,Normal,Regular,0.465,111
+91,200,13,4,3,3,17,Normal,Regular,0.455,100
+85,200,33,13,18,5,11,Normal,Regular,0.425,105
+180,200,8,15,0,2,9,Normal,Regular,0.9,173
+118,200,31,14,7,1,12,Normal,Regular,0.59,135
+151,200,29,12,0,3,15,Normal,Regular,0.755,168
+151,200,27,19,13,2,9,Normal,Regular,0.755,159
+103,200,9,4,11,4,11,Normal,Regular,0.515,108
+144,200,26,6,0,2,13,Normal,Regular,0.72,164
+105,200,16,15,7,2,16,Normal,Regular,0.525,106
+169,200,14,0,8,4,8,Normal,Regular,0.845,183
+169,200,26,8,19,1,11,Normal,Regular,0.845,187
+156,200,15,19,7,5,13,Normal,Regular,0.78,152
+100,200,12,18,13,1,15,Normal,Regular,0.5,94
+112,200,5,5,18,4,8,Normal,Regular,0.56,112
+86,200,34,17,1,1,8,Normal,Regular,0.43,103
+94,200,33,7,18,2,9,Normal,Regular,0.47,120
+121,200,39,3,12,2,17,Normal,Regular,0.605,157
+121,200,27,11,16,4,10,Normal,Regular,0.605,137
+179,200,30,12,3,5,13,Normal,Regular,0.895,197
+134,200,16,7,13,3,12,Normal,Regular,0.67,143
+122,200,32,16,12,4,12,Normal,Regular,0.61,138
+182,200,25,2,2,1,10,At Risk,Regular,0.91,205
+166,200,29,6,3,5,8,Normal,Regular,0.83,189
+154,200,20,12,14,2,16,Normal,Regular,0.77,162
+149,200,56,2,36,5,10,At Risk,Festival,0.745,203
+136,200,33,3,33,5,11,Normal,Festival,0.68,166
+146,200,20,13,50,5,14,Normal,Festival,0.73,153
+143,200,38,8,75,4,15,Normal,Festival,0.715,173
+178,200,27,2,62,5,12,At Risk,Festival,0.89,203
+147,200,57,0,51,5,8,At Risk,Festival,0.735,204
+186,200,39,11,52,5,12,At Risk,Festival,0.93,214
+193,200,57,4,60,5,14,At Risk,Festival,0.965,246
+178,200,68,5,22,4,10,At Risk,Festival,0.89,241
+154,200,38,3,56,4,13,Normal,Festival,0.77,189
+130,200,46,7,50,5,15,Normal,Festival,0.65,169
+142,200,39,13,68,4,12,Normal,Festival,0.71,168
+148,200,64,5,22,4,15,At Risk,Festival,0.74,207
+177,200,37,9,34,4,8,At Risk,Festival,0.885,205
+183,200,29,14,37,4,14,Normal,Festival,0.915,198
+154,200,43,12,77,5,13,Normal,Festival,0.77,185
+183,200,22,7,42,4,9,Normal,Festival,0.915,198
+187,200,26,0,63,4,13,At Risk,Festival,0.935,213
+183,200,62,0,45,5,15,At Risk,Festival,0.915,245
+188,200,56,13,69,5,17,At Risk,Festival,0.94,231
+185,200,49,0,44,5,14,At Risk,Festival,0.925,234
+179,200,33,13,78,4,16,Normal,Festival,0.895,199
+175,200,58,11,21,4,17,At Risk,Festival,0.875,222
+130,200,43,5,29,5,15,Normal,Festival,0.65,168
